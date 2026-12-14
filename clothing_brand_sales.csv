@@ -1,0 +1,9 @@
+index,Brand,Product,Category,Gender,Price,Quantity,Rating,City
+0,Zara,Shirt,Casual,Male,1500,20,4.5,Delhi
+1,H&M,Jeans,Denim,Female,2000,15,4.2,Mumbai
+2,Nike,T-Shirt,Sportswear,Male,1200,30,4.7,Delhi
+3,Adidas,Shoes,Footwear,Male,3500,10,4.6,Pune
+4,Puma,Hoodie,Casual,Female,2500,12,4.3,Mumbai
+5,Levi's,Jeans,Denim,Male,2800,18,4.8,Delhi
+6,Zara,Dress,Formal,Female,3000,8,4.4,Pune
+7,H&M,Shirt,Casual,Male,1000,25,4.1,Mumbai
